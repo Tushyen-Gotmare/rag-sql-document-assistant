@@ -1,0 +1,19 @@
+Northstar Office Systems Pvt. Ltd.
+Quality Test Summary - Product - 0318
+Document ID: NS-DOC-0318
+Department: Product
+Created: 2026-02-15
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+Defects are classified by severity and reproducibility. Critical defects affecting data integrity or widespread availability block release until mitigated or formally accepted by the designated approver.
+
+Scope and context: This record applies to product activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Product team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Success measure: reduce avoidable rework, improve traceability, and make outcomes measurable. The owner should report progress at the next monthly operating review.
+
+Reference ID: NS-PRO-0318. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: product, quality test summary, east, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

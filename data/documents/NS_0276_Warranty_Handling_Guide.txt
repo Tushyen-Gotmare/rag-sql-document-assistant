@@ -1,0 +1,21 @@
+Northstar Office Systems Pvt. Ltd.
+Warranty Handling Guide - Customer Support - 0276
+Document ID: NS-DOC-0276
+Department: Customer Support
+Created: 2026-03-19
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+After resolution, the case owner should record the root cause, corrective action, customer confirmation, and any knowledge-base update. Satisfaction scores should be interpreted alongside resolution time and case complexity.
+
+Scope and context: This record applies to customer support activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Customer Support team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Success measure: reduce avoidable rework, improve traceability, and make outcomes measurable. The owner should report progress at the next monthly operating review.
+
+Service note: ticket priority, resolution duration, status, and satisfaction score are separate measures. Open tickets should not be counted as resolved incidents.
+
+Reference ID: NS-CUS-0276. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: customer support, warranty handling guide, south, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

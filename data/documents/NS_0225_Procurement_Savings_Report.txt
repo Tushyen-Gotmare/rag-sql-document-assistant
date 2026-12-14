@@ -1,0 +1,19 @@
+Northstar Office Systems Pvt. Ltd.
+Procurement Savings Report - Procurement - 0225
+Document ID: NS-DOC-0225
+Department: Procurement
+Created: 2025-04-15
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+Purchase requests must include a business justification, cost centre, quantity, requested delivery date, and at least one comparable quote where practical. Purchase orders must be approved before the supplier commits work.
+
+Scope and context: This record applies to procurement activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Procurement team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Success measure: reduce avoidable rework, improve traceability, and make outcomes measurable. The owner should report progress at the next monthly operating review.
+
+Reference ID: NS-PRO-0225. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: procurement, procurement savings report, west, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

@@ -1,0 +1,19 @@
+Northstar Office Systems Pvt. Ltd.
+Release Notes - Product - 0048
+Document ID: NS-DOC-0048
+Department: Product
+Created: 2025-07-22
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+Defects are classified by severity and reproducibility. Critical defects affecting data integrity or widespread availability block release until mitigated or formally accepted by the designated approver.
+
+Scope and context: This record applies to product activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Product team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Recommended action: review the underlying records for March 2025, validate any exceptions, assign an accountable owner, and record the decision with a due date.
+
+Reference ID: NS-PRO-0048. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: product, release notes, west, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

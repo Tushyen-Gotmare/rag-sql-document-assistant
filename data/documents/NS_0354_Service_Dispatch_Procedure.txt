@@ -1,0 +1,21 @@
+Northstar Office Systems Pvt. Ltd.
+Service Dispatch Procedure - Operations - 0354
+Document ID: NS-DOC-0354
+Department: Operations
+Created: 2024-03-10
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+The operations review for Q3 2025 focused on order fulfilment, stock accuracy, and delivery SLA adherence. Warehouse teams should reconcile physical counts with the inventory ledger and record damaged, reserved, and available stock separately.
+
+Scope and context: This record applies to operations activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Operations team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Success measure: reduce avoidable rework, improve traceability, and make outcomes measurable. The owner should report progress at the next monthly operating review.
+
+Fulfilment note: compare promised and actual delivery dates only for orders with a delivery date. Cancelled and returned orders should be identified separately.
+
+Reference ID: NS-OPE-0354. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: operations, service dispatch procedure, central, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

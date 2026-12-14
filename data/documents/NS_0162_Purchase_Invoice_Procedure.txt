@@ -1,0 +1,21 @@
+Northstar Office Systems Pvt. Ltd.
+Purchase Invoice Procedure - Finance - 0162
+Document ID: NS-DOC-0162
+Department: Finance
+Created: 2026-01-26
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+Receivables older than 45 days are escalated to the account manager. Credit holds may be applied when overdue balances exceed the approved threshold. Finance should record disputes separately from payment delays so that collection metrics remain meaningful.
+
+Scope and context: This record applies to finance activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Finance team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Control point: retain source evidence, use consistent definitions, and escalate unresolved variances through the department manager. Do not infer missing values or treat estimates as confirmed actuals.
+
+Reporting note: amounts in the operational database are stored in INR. For net sales calculations, consider quantity, unit price, and discount percentage; filter order status and date range explicitly.
+
+Reference ID: NS-FIN-0162. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: finance, purchase invoice procedure, north, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

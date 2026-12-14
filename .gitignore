@@ -1,0 +1,15 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+vectorstore/
+logs/
+frontend/node_modules/
+frontend/dist/
+data/database/*.db-journal
+.DS_Store
+Thumbs.db
+project_architecture/
+docs/

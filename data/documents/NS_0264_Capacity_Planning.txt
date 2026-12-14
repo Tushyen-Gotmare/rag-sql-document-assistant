@@ -1,0 +1,21 @@
+Northstar Office Systems Pvt. Ltd.
+Capacity Planning - Operations - 0264
+Document ID: NS-DOC-0264
+Department: Operations
+Created: 2026-04-14
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+The operations review for Q3 2025 focused on order fulfilment, stock accuracy, and delivery SLA adherence. Warehouse teams should reconcile physical counts with the inventory ledger and record damaged, reserved, and available stock separately.
+
+Scope and context: This record applies to operations activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Operations team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Control point: retain source evidence, use consistent definitions, and escalate unresolved variances through the department manager. Do not infer missing values or treat estimates as confirmed actuals.
+
+Fulfilment note: compare promised and actual delivery dates only for orders with a delivery date. Cancelled and returned orders should be identified separately.
+
+Reference ID: NS-OPE-0264. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: operations, capacity planning, west, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.

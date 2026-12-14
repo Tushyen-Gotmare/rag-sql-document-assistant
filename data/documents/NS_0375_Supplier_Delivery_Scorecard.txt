@@ -1,0 +1,19 @@
+Northstar Office Systems Pvt. Ltd.
+Supplier Delivery Scorecard - Procurement - 0375
+Document ID: NS-DOC-0375
+Department: Procurement
+Created: 2024-02-01
+Classification: Internal
+Location: Pune, Maharashtra, India
+
+Supplier scorecards consider unit cost, defect rate, on-time delivery, responsiveness, and documentation quality. A low price should not override repeated quality failures or missing compliance records. Critical suppliers are reviewed quarterly.
+
+Scope and context: This record applies to procurement activity at Northstar Office Systems Pvt. Ltd.. The document owner is the Procurement team. Related business data may be available in the structured company database, including sales orders, customers, expenses, support tickets, products, and monthly targets.
+
+Recommended action: review the underlying records for Q3 2025, validate any exceptions, assign an accountable owner, and record the decision with a due date.
+
+Reference ID: NS-PRO-0375. Classification: Internal. Review cycle: quarterly unless a policy owner specifies otherwise.
+
+Key metadata
+Tags: procurement, supplier delivery scorecard, west, northstar
+Synthetic demonstration data for hybrid SQL + document RAG testing.
