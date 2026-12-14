@@ -40,56 +40,7 @@ The project combines SQL querying, document ingestion, data cleaning, document c
 
 ## 4. Architecture
 
-```text
-                 DATA INGESTION PIPELINE
-
-Source Documents / SQLite DB(s)
-       |
-       v
-Document Loader / DB Connection
-       |
-       v
-Text Extraction and Cleaning
-       |
-       v
-Data Validation
-       |
-       v
-Document Chunking
-       |
-       v
-Local Embedding Model
-       |
-       v
-Vector Store (ChromaDB / Qdrant)
-
-
-                QUERY PROCESSING PIPELINE
-
-User Question
-       |
-       v
-React Frontend
-       |
-       v
-FastAPI Backend
-       |
-       v
-Intent Router (SQL / Docs / Both)
-       |
-       +--> SQL Agent --> SQLite (read-only) --> Result + SQL Query
-       |
-       +--> Hybrid Retriever --> Vector Store --> Context
-       |
-       v
-Google Gemini API
-       |
-       v
-Generated Answer
-       |
-       v
-Answer, SQL, Data Result, Source References
-```
+<img src="image/pipelines.svg" alt="DataPilot AI Architecture" width="800">
 
 ## 5. Technology Stack
 
